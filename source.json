@@ -4,8 +4,13 @@
   "version": "v2.3.0",
   "commit_sha": "1a380d04c3b9ccee6b1d99fe7f725e1d706d5e9d",
   "url": "https://github.com/47ng/actions-clever-cloud",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/47ng/actions-clever-cloud/v2.3.0/sha256-8300683886ed4997b0735bc3c064b8e74148b38c46e081bbb495baef7fca8b53.tar.gz",
+    "sha256": "8300683886ed4997b0735bc3c064b8e74148b38c46e081bbb495baef7fca8b53",
+    "size_bytes": 16257
+  }
 }
